@@ -1,0 +1,211 @@
+[
+  {
+    "id": "1",
+    "name": "Premium Pink Salt",
+    "category": "Food & Grocery",
+    "price": 12.99,
+    "description": "Pure Himalayan pink salt, rich in minerals and perfect for cooking and seasoning.",
+    "images": [
+      "/uploads/1758180223769-1758179773265-1.jpg",
+      "/uploads/1758180223778-1758179773279-pinksalt.png"
+    ],
+    "stock": 50,
+    "featured": true
+  },
+  {
+    "id": "2",
+    "name": "Fresh Potatoes",
+    "category": "Food & Grocery",
+    "price": 3.99,
+    "description": "Farm-fresh potatoes, perfect for cooking, baking, and frying.",
+    "images": [
+      "/uploads/1758180223784-1758179773289-2.jpg",
+      "/uploads/1758180223790-1758179773298-3.jpg"
+    ],
+    "stock": 100
+  },
+  {
+    "id": "3",
+    "name": "Basmati Rice",
+    "category": "Food & Grocery",
+    "price": 18.99,
+    "description": "Premium long-grain basmati rice with authentic aroma and taste.",
+    "images": [
+      "/uploads/1758180223796-1758179773303-3.jpg",
+      "/uploads/1758180223800-1758179773313-4.jpg"
+    ],
+    "stock": 75
+  },
+  {
+    "id": "4",
+    "name": "Mixed Pulses",
+    "category": "Food & Grocery",
+    "price": 8.99,
+    "description": "Nutritious mix of lentils and beans, high in protein and fiber.",
+    "images": [
+      "/uploads/1758180223805-1758179773317-4.jpg",
+      "/uploads/1758180223811-1758179773322-ginger.jpg"
+    ],
+    "stock": 60
+  },
+  {
+    "id": "5",
+    "name": "Fresh Ginger",
+    "category": "Food & Grocery",
+    "price": 4.99,
+    "description": "Fresh ginger root, perfect for cooking and health benefits.",
+    "images": [
+      "/uploads/1758180223814-1758179773329-ginger.jpg",
+      "/uploads/1758180223816-1758179773332-1.jpg"
+    ],
+    "stock": 40
+  },
+  {
+    "id": "6",
+    "name": "Luxury Bed Sheets",
+    "category": "Home & Living",
+    "price": 79.99,
+    "description": "Soft cotton bed sheets with elegant design and premium quality.",
+    "images": [
+      "/images/6.jpg",
+      "/uploads/1758180223822-1758179773341-towels.png"
+    ],
+    "stock": 30,
+    "featured": true
+  },
+  {
+    "id": "7",
+    "name": "Designer Pillow Covers",
+    "category": "Home & Living",
+    "price": 24.99,
+    "description": "Beautiful pillow covers with modern patterns and soft fabric.",
+    "images": [
+      "/images/7.jpg",
+      "/uploads/1758180223828-1758179773350-towels.png"
+    ],
+    "stock": 45
+  },
+  {
+    "id": "8",
+    "name": "Premium Towels",
+    "category": "Home & Living",
+    "price": 34.99,
+    "description": "Absorbent and soft towels made from high-quality cotton.",
+    "images": [
+      "/uploads/1758180223836-1758179773364-towels.png",
+      "/images/9.jpg"
+    ],
+    "stock": 55
+  },
+  {
+    "id": "9",
+    "name": "Cozy Blankets",
+    "category": "Home & Living",
+    "price": 89.99,
+    "description": "Warm and comfortable blankets perfect for all seasons.",
+    "images": [
+      "/images/9.jpg",
+      "/uploads/1758180223845-1758179773381-towels.png"
+    ],
+    "stock": 25,
+    "featured": true
+  },
+  {
+    "id": "10",
+    "name": "Comfortable Socks",
+    "category": "Fashion",
+    "price": 12.99,
+    "description": "Soft and durable socks for everyday comfort.",
+    "images": [
+      "/uploads/1758180223849-1758179773389-socks.jpg",
+      "/uploads/1758180223851-1758179773391-jackets.jpg"
+    ],
+    "stock": 80
+  },
+  {
+    "id": "11",
+    "name": "Leather Jackets",
+    "category": "Fashion",
+    "price": 199.99,
+    "description": "Stylish genuine leather jackets with modern design.",
+    "images": [
+      "/uploads/1758180223852-1758179773394-jackets.jpg",
+      "/uploads/1758180223854-1758179773396-socks.jpg"
+    ],
+    "stock": 20,
+    "featured": true
+  },
+  {
+    "id": "12",
+    "name": "Casual Hoodies",
+    "category": "Fashion",
+    "price": 49.99,
+    "description": "Comfortable hoodies perfect for casual wear.",
+    "images": [
+      "/uploads/1758180223856-1758179773398-12.jpg",
+      "/uploads/1758180223860-1758179773402-jackets.jpg"
+    ],
+    "stock": 65
+  },
+  {
+    "id": "13",
+    "name": "Sports Equipment Set",
+    "category": "Sports & Recreation",
+    "price": 129.99,
+    "description": "Complete sports equipment set for various activities.",
+    "images": [
+      "/images/13.jpg",
+      "/uploads/1758180223866-1758179773406-14.jpg"
+    ],
+    "stock": 35
+  },
+  {
+    "id": "14",
+    "name": "Surgical Instruments",
+    "category": "Medical & Health",
+    "price": 299.99,
+    "description": "Professional grade surgical instruments for medical use.",
+    "images": [
+      "/uploads/1758180223870-1758179773411-14.jpg",
+      "/uploads/1758180223879-1758179773413-12.jpg"
+    ],
+    "stock": 15
+  },
+  {
+    "id": "15",
+    "name": "Christmas Cards Set",
+    "category": "Seasonal & Gifts",
+    "price": 19.99,
+    "description": "Beautiful Christmas cards with festive designs.",
+    "images": [
+      "/uploads/1758180223883-1758179773417-christmas.png",
+      "/images/16.jpg"
+    ],
+    "stock": 100
+  },
+  {
+    "id": "16",
+    "name": "Christmas Trees",
+    "category": "Seasonal & Gifts",
+    "price": 89.99,
+    "description": "Artificial Christmas trees with realistic appearance.",
+    "images": [
+      "/images/16.jpg",
+      "/uploads/1758180223890-1758179773421-christmas.png"
+    ],
+    "stock": 12,
+    "featured": true
+  },
+  {
+    "id": "17",
+    "name": "Christmas Decorations",
+    "category": "Seasonal & Gifts",
+    "price": 39.99,
+    "description": "Festive Christmas decoration items for home and office.",
+    "images": [
+      "/images/17.jpg",
+      "/uploads/1758180223898-1758179773430-christmas.png"
+    ],
+    "stock": 70
+  }
+]
